@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>江湖风云录 - 武侠世界</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="rain-canvas"></canvas>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">江湖风云录</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#sects">门派</a></li>
+                <li><a href="#weapons">神兵</a></li>
+                <li><a href="#skills">武学</a></li>
+                <li><a href="#story">江湖</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">刀光剑影 纵横江湖</h1>
+            <p class="hero-subtitle">一剑西来，天外飞仙。踏遍千里江河，笑傲武林风云。</p>
+            <button class="btn-enter" id="btn-enter">踏入江湖</button>
+        </div>
+        <div class="scroll-hint">
+            <span>向下探索</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="sects" class="section sects-section">
+        <div class="container">
+            <h2 class="section-title">名门正派</h2>
+            <div class="sects-grid">
+                <div class="sect-card" data-sect="shaolin">
+                    <div class="sect-icon">禅</div>
+                    <h3>少林寺</h3>
+                    <p>天下武功出少林，七十二绝技威震天下。千年古刹，禅武合一。</p>
+                    <div class="sect-stats">
+                        <span>攻击力: ★★★★★</span>
+                        <span>防御力: ★★★★★</span>
+                        <span>内力: ★★★★★</span>
+                    </div>
+                </div>
+                <div class="sect-card" data-sect="wudang">
+                    <div class="sect-icon">道</div>
+                    <h3>武当派</h3>
+                    <p>以柔克刚，四两拨千斤。太极剑法与梯云纵名震武林。</p>
+                    <div class="sect-stats">
+                        <span>攻击力: ★★★★☆</span>
+                        <span>防御力: ★★★★★</span>
+                        <span>内力: ★★★★★</span>
+                    </div>
+                </div>
+                <div class="sect-card" data-sect="emei">
+                    <div class="sect-icon">峨</div>
+                    <h3>峨眉派</h3>
+                    <p>峨眉天下秀，剑法飘逸灵动。灭绝师太一柄倚天剑令群雄侧目。</p>
+                    <div class="sect-stats">
+                        <span>攻击力: ★★★★☆</span>
+                        <span>防御力: ★★★☆☆</span>
+                        <span>内力: ★★★★☆</span>
+                    </div>
+                </div>
+                <div class="sect-card" data-sect="gaibang">
+                    <div class="sect-icon">丐</div>
+                    <h3>丐帮</h3>
+                    <p>天下第一大帮，降龙十八掌刚猛无匹，打狗棒法变化万千。</p>
+                    <div class="sect-stats">
+                        <span>攻击力: ★★★★★</span>
+                        <span>防御力: ★★★☆☆</span>
+                        <span>内力: ★★★★☆</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="weapons" class="section weapons-section">
+        <div class="container">
+            <h2 class="section-title">上古神兵</h2>
+            <div class="weapons-showcase">
+                <div class="weapon-item">
+                    <div class="weapon-visual">
+                        <div class="sword sword-1"></div>
+                    </div>
+                    <div class="weapon-info">
+                        <h3>倚天剑</h3>
+                        <p class="weapon-origin">出处: 《倚天屠龙记》</p>
+                        <p>号令天下，莫敢不从。倚天不出，谁与争锋？此剑削铁如泥，剑气逼人。</p>
+                        <div class="weapon-power">
+                            <span>锋利度: 98</span>
+                            <div class="power-bar"><div class="power-fill" style="width: 98%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="weapon-item">
+                    <div class="weapon-visual">
+                        <div class="sword sword-2"></div>
+                    </div>
+                    <div class="weapon-info">
+                        <h3>屠龙刀</h3>
+                        <p class="weapon-origin">出处: 《倚天屠龙记》</p>
+                        <p>武林至尊，宝刀屠龙。号令天下，莫敢不从。刀重六十二斤，刀锋无坚不摧。</p>
+                        <div class="weapon-power">
+                            <span>威力: 99</span>
+                            <div class="power-bar"><div class="power-fill" style="width: 99%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="weapon-item">
+                    <div class="weapon-visual">
+                        <div class="sword sword-3"></div>
+                    </div>
+                    <div class="weapon-info">
+                        <h3>玄铁重剑</h3>
+                        <p class="weapon-origin">出处: 《神雕侠侣》</p>
+                        <p>重剑无锋，大巧不工。重八十一斤，乃独孤求败所铸，杨过以此剑纵横天下。</p>
+                        <div class="weapon-power">
+                            <span>威力: 95</span>
+                            <div class="power-bar"><div class="power-fill" style="width: 95%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="weapon-item">
+                    <div class="weapon-visual">
+                        <div class="sword sword-4"></div>
+                    </div>
+                    <div class="weapon-info">
+                        <h3>君子剑</h3>
+                        <p class="weapon-origin">出处: 《笑傲江湖》</p>
+                        <p>君子无双，剑走轻灵。此剑乃华山派镇派之宝，剑法飘逸出尘。</p>
+                        <div class="weapon-power">
+                            <span>锋利度: 90</span>
+                            <div class="power-bar"><div class="power-fill" style="width: 90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">绝世武学</h2>
+            <div class="skills-wheel">
+                <div class="skill-card active" data-skill="0">
+                    <h3>九阳神功</h3>
+                    <p>至刚至阳，内力无穷无尽。练成此功者，百毒不侵，内力自生。</p>
+                    <div class="skill-detail">
+                        <span>类型: 内功心法</span>
+                        <span>品阶: 绝世</span>
+                        <span>威力: 无穷</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-skill="1">
+                    <h3>独孤九剑</h3>
+                    <p>无招胜有招，破尽天下武功。分总诀式、破剑式、破刀式等九式。</p>
+                    <div class="skill-detail">
+                        <span>类型: 剑法</span>
+                        <span>品阶: 绝世</span>
+                        <span>威力: 极高</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-skill="2">
+                    <h3>降龙十八掌</h3>
+                    <p>至刚至猛，天下第一掌法。飞龙在天、亢龙有悔，招招势不可挡。</p>
+                    <div class="skill-detail">
+                        <span>类型: 掌法</span>
+                        <span>品阶: 绝世</span>
+                        <span>威力: 极高</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-skill="3">
+                    <h3>葵花宝典</h3>
+                    <p>快如闪电，鬼神莫测。欲练此功，必先自宫。天下武功，无坚不摧，唯快不破。</p>
+                    <div class="skill-detail">
+                        <span>类型: 综合</span>
+                        <span>品阶: 绝世</span>
+                        <span>威力: 极高</span>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-nav">
+                <button class="skill-nav-btn" data-dir="prev">&larr;</button>
+                <button class="skill-nav-btn" data-dir="next">&rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="section story-section">
+        <div class="container">
+            <h2 class="section-title">江湖轶事</h2>
+            <div class="story-scroll">
+                <div class="story-entry">
+                    <div class="story-date">洪武十七年</div>
+                    <div class="story-content">
+                        <h3>华山论剑</h3>
+                        <p>东邪、西毒、南帝、北丐、中神通五位绝顶高手齐聚华山之巅，论剑七日七夜，终以王重阳技高一筹，夺得天下第一之名。</p>
+                    </div>
+                </div>
+                <div class="story-entry">
+                    <div class="story-date">永乐三年</div>
+                    <div class="story-content">
+                        <h3>光明顶之战</h3>
+                        <p>六大门派围攻光明顶，张无忌以九阳神功和乾坤大袋力挽狂澜，化解明教覆灭之危。</p>
+                    </div>
+                </div>
+                <div class="story-entry">
+                    <div class="story-date">正德十年</div>
+                    <div class="story-content">
+                        <h3>黑木崖之变</h3>
+                        <p>任我行重夺教主之位，日月神教一统江湖，东方不败败走黑木崖。</p>
+                    </div>
+                </div>
+                <div class="story-entry">
+                    <div class="story-date">嘉靖元年</div>
+                    <div class="story-content">
+                        <h3>决战紫禁之巅</h3>
+                        <p>西门吹雪与叶孤城于紫禁之巅一战，天外飞仙对决一剑光寒十四州，惊天地泣鬼神。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-quote">
+                    "侠之大者，为国为民"
+                </div>
+                <p class="footer-copyright">江湖风云录 &copy; 2026 武侠世界</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal-sect">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
